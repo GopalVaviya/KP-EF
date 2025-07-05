@@ -20,6 +20,7 @@ export const API_ENDPOINTS = {
     LOGIN: buildApiUrl('api/user/login'),
     VALIDATE_SESSION: buildApiUrl('api/user/validate-session'),
     PROFILE: buildApiUrl('api/user/profile'),
+    GET_USER: buildApiUrl('api/user'),
     PASSWORD: buildApiUrl('api/user/password'),
   }
 }; 

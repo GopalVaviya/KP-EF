@@ -38,7 +38,7 @@ const PasswordManager: React.FC = () => {
   const fetchUser = async () => {
     try {
       setIsLoading(true);
-      const response = await fetch(API_ENDPOINTS.USER.PROFILE);
+      const response = await fetch(API_ENDPOINTS.USER.GET_USER);
       if (response.ok) {
         const userData = await response.json();
         setUser(userData);

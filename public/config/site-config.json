@@ -1,0 +1,244 @@
+{
+  "company": {
+    "name": "KP Solar Energy",
+    "tagline": "Powering Your Future with Clean Energy",
+    "description": "Leading solar energy solutions provider in Australia, specializing in residential and commercial solar installations.",
+    "founded": "2023"
+  },
+  "contact": {
+    "phone": {
+      "primary": "+61 414 090 534",
+      "display": "+61 414 090 534",
+      "link": "tel:+61414090534"
+    },
+    "email": {
+      "primary": "info@kpsolarenergy.com",
+      "support": "support@kpsolarenergy.com"
+    },
+    "address": {
+      "street": "26 Winmalee Drive",
+      "suburb": "Glen Waverley",
+      "state": "VIC",
+      "postcode": "3150",
+      "country": "Australia",
+      "full": "26 Winmalee Drive, Glen Waverley, VIC 3150, Australia",
+      "googleMapsLink": "https://www.google.com/maps/place/26+Winmalee+Dr,+Glen+Waverley+VIC+3150,+Australia"
+    },
+    "businessHours": {
+      "weekdays": "Mon-Fri 8AM-6PM AEST",
+      "saturday": "Sat 9AM-4PM AEST",
+      "sunday": "Sun Closed"
+    },
+    "serviceAreas": [
+      "Melbourne",
+      "Glen Waverley",
+      "Box Hill",
+      "Doncaster",
+      "Camberwell",
+      "Hawthorn",
+      "Richmond",
+      "South Yarra"
+    ]
+  },
+  "stats": {
+    "experience": 1,
+    "projectsCompleted": 150,
+    "happyCustomers": 500,
+    "solarInstalled": "2MW+",
+    "customerSavings": 2.5,
+    "customerSupport": "24/7",
+    "warrantyYears": 25,
+    "savingsPercentage": 90
+  },
+  "solarSystems": {
+    "6.6kW": {
+      "size": "6.6kW",
+      "price": "$6,999",
+      "originalPrice": "$8,999",
+      "savings": "$1,800-2,200/year",
+      "panels": "15 x 440W Premium Panels",
+      "inverter": "5kW Single Phase Inverter",
+      "dailyGeneration": "26-30 kWh/day",
+      "annualGeneration": "9,500-11,000 kWh/year",
+      "payback": "3-4 years",
+      "roofSpace": "35-40m²",
+      "co2Reduction": "7-8 tonnes/year",
+      "description": "Australia's most popular residential solar system",
+      "suitableFor": [
+        "3-4 bedroom homes",
+        "Families of 3-4 people",
+        "Quarterly bills $400-600",
+        "Daily usage 20-25 kWh",
+        "North/East/West facing roofs",
+        "Available roof space 35-40m²"
+      ]
+    },
+    "7.9kW": {
+      "size": "7.9kW",
+      "price": "$8,999",
+      "originalPrice": "$11,999",
+      "savings": "$2,400-2,800/year",
+      "panels": "18 x 440W Premium Panels",
+      "inverter": "6kW Single Phase Inverter",
+      "dailyGeneration": "32-37 kWh/day",
+      "annualGeneration": "11,500-13,500 kWh/year",
+      "payback": "3-4 years",
+      "roofSpace": "42-48m²",
+      "co2Reduction": "9-10 tonnes/year",
+      "description": "Perfect for growing families with higher energy needs",
+      "suitableFor": [
+        "4-5 bedroom homes",
+        "Families of 4-6 people",
+        "Quarterly bills $600-800",
+        "Daily usage 25-35 kWh",
+        "Pool or air conditioning",
+        "Available roof space 42-48m²"
+      ]
+    },
+    "10.5kW": {
+      "size": "10.5kW",
+      "price": "$12,999",
+      "originalPrice": "$16,999",
+      "savings": "$3,200-3,800/year",
+      "panels": "24 x 440W Premium Panels",
+      "inverter": "8kW Three Phase Inverter",
+      "dailyGeneration": "42-48 kWh/day",
+      "annualGeneration": "15,500-17,500 kWh/year",
+      "payback": "3-4 years",
+      "roofSpace": "56-64m²",
+      "co2Reduction": "12-13 tonnes/year",
+      "description": "Ideal for large homes with high energy consumption",
+      "suitableFor": [
+        "5+ bedroom homes",
+        "Large families (6+ people)",
+        "Quarterly bills $800-1200",
+        "Daily usage 35-45 kWh",
+        "Multiple appliances/pool/AC",
+        "Available roof space 56-64m²"
+      ],
+      "benefits": [
+        {
+          "icon": "energy",
+          "title": "Three Phase Power",
+          "description": "Designed for homes with three-phase electrical connections"
+        },
+        {
+          "icon": "money",
+          "title": "Maximum Savings",
+          "description": "Substantial energy generation for large households"
+        },
+        {
+          "icon": "home",
+          "title": "Large Home Solution",
+          "description": "Perfect for big families with high energy consumption"
+        },
+        {
+          "icon": "eco",
+          "title": "Major Environmental Impact",
+          "description": "Reduces CO2 emissions by 12-13 tonnes annually"
+        }
+      ],
+      "included": [
+        "30 x 350W Tier 1 Solar Panels",
+        "8kW Three Phase Inverter (Fronius/SMA)",
+        "Professional Installation",
+        "Electrical Compliance Certificate",
+        "25-Year Panel Warranty",
+        "10-Year Inverter Warranty",
+        "Smart Monitoring System",
+        "Grid Connection Assistance"
+      ]
+    },
+    "13.2kW": {
+      "size": "13.2kW",
+      "price": "$16,999",
+      "originalPrice": "$21,999",
+      "savings": "$4,000-4,800/year",
+      "panels": "30 x 440W Premium Panels",
+      "inverter": "10kW Three Phase Inverter",
+      "dailyGeneration": "53-60 kWh/day",
+      "annualGeneration": "19,500-22,000 kWh/year",
+      "payback": "3-4 years",
+      "roofSpace": "70-80m²",
+      "co2Reduction": "15-16 tonnes/year",
+      "description": "Maximum solar solution for luxury homes and high usage",
+      "suitableFor": [
+        "Luxury/executive homes",
+        "Very large families",
+        "Quarterly bills $1200+",
+        "Daily usage 45+ kWh",
+        "Electric vehicles/heating",
+        "Available roof space 70-80m²"
+      ]
+    }
+  },
+  "services": [
+    {
+      "title": "Residential Solar",
+      "description": "Premium solar solutions for homes. Reduce your electricity bills and increase your property value with our high-quality residential solar systems.",
+      "icon": "home",
+      "link": "/residential-solar",
+      "features": [
+        "Free home assessment",
+        "Custom system design",
+        "Professional installation",
+        "25-year warranty",
+        "Monitoring & support"
+      ]
+    },
+    {
+      "title": "Commercial Solar",
+      "description": "Scalable solar solutions for businesses. Cut operational costs and demonstrate environmental responsibility with commercial solar installations.",
+      "icon": "building",
+      "link": "/commercial-solar",
+      "features": [
+        "Business energy audit",
+        "Scalable solutions",
+        "Tax incentives",
+        "ROI optimization",
+        "Ongoing maintenance"
+      ]
+    },
+    {
+      "title": "Solar Maintenance",
+      "description": "Keep your solar system performing at its best. Our comprehensive maintenance services ensure maximum efficiency and longevity.",
+      "icon": "maintenance",
+      "link": "/maintenance",
+      "features": [
+        "Regular inspections",
+        "Performance monitoring",
+        "Cleaning services",
+        "Repair & replacement",
+        "System optimization"
+      ]
+    },
+    {
+      "title": "Battery Storage",
+      "description": "Store excess solar energy for use anytime. Our battery storage solutions provide energy independence and backup power security.",
+      "icon": "battery",
+      "link": "/solar-battery",
+      "features": [
+        "Energy independence",
+        "Backup power",
+        "Peak shaving",
+        "Grid stability",
+        "Smart integration"
+      ]
+    }
+  ],
+  "promotions": {
+    "current": {
+      "title": "Limited Time Solar Special",
+      "description": "Get premium solar installation with up to $3,000 savings",
+      "discount": "Up to $3,000 OFF",
+      "validUntil": "2024-12-31",
+      "terms": "Valid for new installations only. Cannot be combined with other offers."
+    }
+  },
+  "popup": {
+    "enabled": true,
+    "initialDelay": 3000,
+    "autoCloseDelay": 2000,
+    "recurringInterval": 60000
+  }
+}
